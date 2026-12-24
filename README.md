@@ -1,5 +1,7 @@
 # PyCharm look for VS Code
 
+![VS Code with the PyCharm look: rounded panels on a lighter frame, the blue activity bar button, the Commit view beside the editor and the Git log across the bottom](docs/screenshot.png)
+
 My VS Code setup that looks like PyCharm: JetBrains Darcula colors, two-tone frame and content,
 rounded panels, the blue activity bar button, and IntelliJ-style Commit and Git Log views.
 
