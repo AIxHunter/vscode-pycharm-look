@@ -5,9 +5,9 @@ rounded panels, the blue activity bar button, and IntelliJ-style Commit and Git 
 
 ## Install (Linux or macOS)
 
-Clone or copy this folder to the machine, then run in it:
-
 ```sh
+git clone https://github.com/AIxHunter/vscode-pycharm-look.git
+cd vscode-pycharm-look
 ./install.sh
 ```
 
