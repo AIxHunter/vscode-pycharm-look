@@ -36,6 +36,8 @@
     // CSS injected by the Custom CSS and JS Loader extension (activity bar button and rounded panels)
     "vscode_custom_css.imports": ["file:///home/d4rkc0de/.config/Code/User/pycharm-style.css"],
     "vscode_custom_css.statusbar": false,
+    // Newer VS Code versions have their own rounded panels: off, so pycharm-style.css draws them (older versions ignore this)
+    "workbench.experimental.modernUI": false,
     "window.openFoldersInNewWindow": "on",
     "workbench.secondarySideBar.defaultVisibility": "hidden",
     "explorer.confirmDelete": false
