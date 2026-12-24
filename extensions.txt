@@ -1,0 +1,3 @@
+# Marketplace extensions this look needs. IntelliJ-Style-Git is installed from extensions/*.vsix.
+anan.jetbrains-darcula-theme
+be5invis.vscode-custom-css

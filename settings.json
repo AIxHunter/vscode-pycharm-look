@@ -1,0 +1,42 @@
+{
+    "claudeCode.preferredLocation": "panel",
+    "claudeCode.newLook": true,
+    "claudeCode.systemNotifications": true,
+    "workbench.colorTheme": "JetBrains Darcula Theme",
+    // PyCharm-style two-tone: the frame (title bar, activity bar, status bar) stays #3C3F41,
+    // the content of the side bar, editor and panel is #2B2B2B, with frame-colored gaps between them
+    "workbench.colorCustomizations": {
+        "[JetBrains Darcula Theme]": {
+            "sideBar.background": "#2B2B2B",
+            "sideBarSectionHeader.background": "#2B2B2B",
+            "sideBarSectionHeader.border": "#2B2B2B",
+            "panel.background": "#2B2B2B",
+            "editorGroupHeader.tabsBackground": "#2B2B2B",
+            "editorGroupHeader.tabsBorder": "#2B2B2B",
+            "tab.activeBackground": "#2B2B2B",
+            "tab.inactiveBackground": "#2B2B2B",
+            "tab.border": "#2B2B2B",
+            "tab.hoverBackground": "#323232",
+            "tab.unfocusedHoverBackground": "#323232",
+            "breadcrumb.background": "#2B2B2B",
+            "editorGutter.background": "#2B2B2B",
+            "activityBar.border": "#3C3F41",
+            "sideBar.border": "#3C3F41",
+            "panel.border": "#3C3F41",
+            "editorGroup.border": "#3C3F41",
+            "titleBar.border": "#3C3F41",
+            "statusBar.border": "#3C3F41",
+            // the open view's activity bar icon: white on PyCharm's blue
+            "activityBar.activeBackground": "#3573F0",
+            "activityBar.activeBorder": "#3573F0",
+            "activityBar.foreground": "#FFFFFF",
+            "activityBar.inactiveForeground": "#CED0D6"
+        }
+    },
+    // CSS injected by the Custom CSS and JS Loader extension (activity bar button and rounded panels)
+    "vscode_custom_css.imports": ["file:///home/d4rkc0de/.config/Code/User/pycharm-style.css"],
+    "vscode_custom_css.statusbar": false,
+    "window.openFoldersInNewWindow": "on",
+    "workbench.secondarySideBar.defaultVisibility": "hidden",
+    "explorer.confirmDelete": false
+}

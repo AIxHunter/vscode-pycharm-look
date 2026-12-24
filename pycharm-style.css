@@ -1,0 +1,34 @@
+/* PyCharm-style activity bar: the open view's icon sits on a rounded blue square inside the bar
+   instead of filling the whole cell. The blue and the white icon come from
+   workbench.colorCustomizations (activityBar.activeBackground / activityBar.foreground);
+   loaded by the Custom CSS and JS Loader extension (vscode_custom_css.imports). */
+.monaco-workbench .activitybar > .content :not(.monaco-menu) > .monaco-action-bar .action-item.checked .active-item-indicator {
+  top: 6px !important;
+  left: 6px !important;
+  width: 36px !important;
+  height: 36px !important;
+  margin: 0 !important; /* VS Code gives the indicator a 3px top margin, which pushed the square below the icon */
+  border-radius: 7px;
+}
+
+/* Islands, as in PyCharm: the side bars, editor and panel are rounded areas on the frame color.
+   Each part paints the frame color around a rounded rectangle 2px inside its edges; the part's
+   own overflow clipping keeps that paint inside the part. */
+.monaco-workbench .part.sidebar,
+.monaco-workbench .part.auxiliarybar,
+.monaco-workbench .part.editor,
+.monaco-workbench .part.panel {
+  position: relative;
+}
+.monaco-workbench .part.sidebar::after,
+.monaco-workbench .part.auxiliarybar::after,
+.monaco-workbench .part.editor::after,
+.monaco-workbench .part.panel::after {
+  content: '';
+  position: absolute;
+  inset: 2px;
+  border-radius: 10px;
+  box-shadow: 0 0 0 24px #3C3F41;
+  pointer-events: none;
+  z-index: 30;
+}
