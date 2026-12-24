@@ -17,9 +17,15 @@ if ! command -v code >/dev/null; then
 fi
 
 echo "== Installing extensions"
-for ext in $(grep -v '^#' extensions.txt) extensions/*.vsix; do
+for ext in $(grep -v '^#' extensions.txt); do
   code --install-extension "$ext" --force </dev/null
 done
+# The Commit and Git Log views aren't on the Marketplace: get the latest release from GitHub
+tmp="$(mktemp -d)"
+trap 'rm -rf "$tmp"' EXIT
+curl -fsSL -o "$tmp/intellij-style-git.vsix" \
+  https://github.com/AIxHunter/IntelliJ-Style-Git/releases/latest/download/intellij-style-git.vsix
+code --install-extension "$tmp/intellij-style-git.vsix" --force </dev/null
 
 echo "== Copying settings to $user_dir"
 mkdir -p "$user_dir"

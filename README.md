@@ -15,7 +15,7 @@ The script installs the extensions, backs up your current `settings.json` and re
 prints the three last steps to do inside VS Code.
 
 On Windows, do it by hand: install the extensions listed in `extensions.txt` and
-`extensions/*.vsix`, copy `settings.json` and `pycharm-style.css` to `%APPDATA%\Code\User`, change
+[intellij-style-git.vsix](https://github.com/AIxHunter/IntelliJ-Style-Git/releases/latest/download/intellij-style-git.vsix), copy `settings.json` and `pycharm-style.css` to `%APPDATA%\Code\User`, change
 the path in `vscode_custom_css.imports` to
 `file:///C:/Users/<you>/AppData/Roaming/Code/User/pycharm-style.css`, start VS Code once as
 administrator to run "Enable Custom CSS and JS", then follow steps 2 and 3 that `install.sh` prints.
@@ -33,7 +33,9 @@ An update replaces the patched file, so the rounded panels and the blue button d
 | `settings.json` | theme, colors and the other VS Code settings |
 | `pycharm-style.css` | blue activity bar button and rounded panels, loaded by the Custom CSS and JS Loader extension |
 | `extensions.txt` | the theme and the Custom CSS and JS Loader |
-| `extensions/intellij-style-git-0.1.2.vsix` | Commit and Git Log views, built from [IntelliJ-Style-Git](https://github.com/AIxHunter/IntelliJ-Style-Git) |
+
+The Commit and Git Log views come from [IntelliJ-Style-Git](https://github.com/AIxHunter/IntelliJ-Style-Git):
+`install.sh` downloads its latest release.
 
 To save changes made on this machine back here (Linux):
 
